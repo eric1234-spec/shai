@@ -4,6 +4,8 @@
 
 ## 剪辑素材
 
-[下载独立 MP4 片段与来源时间码](https://github.com/eric1234-spec/shai/releases/download/v1.0-sga-assets/sga-consistency-assets.zip)
+[下载全横屏素材包（45 段 MP4）](https://github.com/eric1234-spec/shai/releases/download/v1.1-sga-assets/sga-consistency-wide-assets.zip)
 
-解压后可按文件名顺序导入。每段 MP4 使用原始速度，并尽量保留原画幅。压缩包内的 `sources.csv` 记录各片段的来源链接和原视频入点、出点。采访文件包含开场引用的完整语段。歌曲见 [Lil Tjay 的官方发行页](https://liltjay.lnk.to/Intro)。
+新版替换了 7 处来自竖屏的画面，素材包含成片使用的 40 段横屏画面和 5 段备用长素材。片头采用对爵士赛前热身、场边投篮特写和脚步练习。备用素材 44–45 来自 Cory Cash 于 2026 年发布的赛前热身。
+
+解压后可按文件名顺序导入。每个 MP4 使用原始播放速度。压缩包内的 `sources.csv` 记录各片段的来源链接和原视频入点、出点。采访文件包含开场引用的完整语段。歌曲见 [Lil Tjay 的官方发行页](https://liltjay.lnk.to/Intro)。
